@@ -7,12 +7,12 @@
   Tiny native Windows app: one portable exe, no installer, no network, no admin rights.
 </p>
 <p align="center">
-  <a href="https://github.com/LightSuite/LightDataDiff/releases/latest"><img src="https://img.shields.io/github/v/release/LightSuite/LightDataDiff?style=for-the-badge&logo=github&label=release&color=2ea44f" alt="Latest release"></a>
-  <a href="https://github.com/LightSuite/LightDataDiff/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/LightSuite/LightDataDiff/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI" alt="CI status"></a>
+  <a href="https://github.com/j0KZ/LightDataDiff/releases/latest"><img src="https://img.shields.io/github/v/release/j0KZ/LightDataDiff?style=for-the-badge&logo=github&label=release&color=2ea44f" alt="Latest release"></a>
+  <a href="https://github.com/j0KZ/LightDataDiff/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/j0KZ/LightDataDiff/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI" alt="CI status"></a>
   <a href="#compatibility-and-limits"><img src="https://img.shields.io/badge/Windows-10%2022H2%20%7C%2011%20x64-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 22H2 and Windows 11 x64"></a>
   <a href="#building"><img src="https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++17"></a>
   <a href="#features"><img src="https://img.shields.io/badge/Framework-Win32-24292F?style=for-the-badge&logo=windows&logoColor=white" alt="Win32"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/LightSuite/LightDataDiff?style=for-the-badge&color=blue" alt="MIT License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/j0KZ/LightDataDiff?style=for-the-badge&color=blue" alt="MIT License"></a>
 </p>
 <p align="center">
   <a href="#features">Features</a> ·
@@ -78,7 +78,7 @@ The same CSV files in LightDataDiff and in the table view of [WinMerge](https://
 
 ## Download
 
-Download `LightDataDiff-v*-win64.zip` from [Releases](https://github.com/LightSuite/LightDataDiff/releases/latest), extract it and run `LightDataDiff.exe`. To remove it, delete the exe and the folder `%APPDATA%\LightDataDiff`.
+Download `LightDataDiff-v*-win64.zip` from [Releases](https://github.com/j0KZ/LightDataDiff/releases/latest), extract it and run `LightDataDiff.exe`. To remove it, delete the exe and the folder `%APPDATA%\LightDataDiff`.
 
 The exe is not signed yet, so Windows may show a SmartScreen warning the first time. You can check that the file is the one built here:
 
